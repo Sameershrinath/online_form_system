@@ -1,0 +1,15 @@
+# Render Deploy Configuration
+services:
+  - type: web
+    name: dynamic-form-app
+    env: docker
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        fromService:
+          type: web
+          name: dynamic-form-app
+          property: port
+    healthCheckPath: /api/health

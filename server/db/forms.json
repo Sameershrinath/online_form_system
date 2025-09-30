@@ -1,0 +1,39 @@
+{
+  "forms": [
+    {
+      "id": "4c5ba399-80fc-4c6e-bbd3-7a79017b1c5a",
+      "title": "Submission",
+      "description": "enter the details of submission",
+      "fields": [
+        {
+          "id": "field_1759221189837_fp15r176k",
+          "type": "text",
+          "label": "Enter Name",
+          "placeholder": "",
+          "required": false
+        },
+        {
+          "id": "field_1759221015053_vcmbps8tv",
+          "type": "text",
+          "label": "Mobile",
+          "placeholder": "Enter your Mobile no",
+          "required": true
+        },
+        {
+          "id": "field_1759221210502_xa9b53aju",
+          "type": "checkbox",
+          "label": "gender",
+          "placeholder": "",
+          "required": false,
+          "options": [
+            "Option 1",
+            "Option 2"
+          ]
+        }
+      ],
+      "createdAt": "2025-09-30T08:31:44.134Z",
+      "updatedAt": "2025-09-30T08:33:37.519Z",
+      "isActive": true
+    }
+  ]
+}
